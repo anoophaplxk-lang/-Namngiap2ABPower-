@@ -1,1 +1,0 @@
-# -Namngiap2ABPower-
